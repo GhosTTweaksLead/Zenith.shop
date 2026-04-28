@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHADOWKIT • Elite Cheats & Boosts</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  
+  <!-- PAYPAL -->
+  <script src="https://www.paypalobjects.com/ncp/cart/cart.js" data-merchant-id="AHDKC3EHD6K2Y"></script>
+
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; background: #050505; }
+    .neon { text-shadow: 0 0 25px #00ff9d, 0 0 50px #00ff9d; }
+    .glass { background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(16px); border: 1px solid rgba(0, 255, 157, 0.25); }
+    .product-card {
+      transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .product-card:hover {
+      transform: translateY(-20px) scale(1.05);
+      box-shadow: 0 0 80px rgba(0, 255, 157, 0.45);
+    }
+    .video-container video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body class="text-white">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 w-full z-50 glass border-b border-emerald-500/30">
+    <div class="max-w-7xl mx-auto px-8 py-6 flex justify-between items-center">
+      <div class="text-4xl font-black tracking-tighter neon text-emerald-400">SHADOWKIT</div>
+      <div class="flex gap-10 text-lg font-medium">
+        <a href="#cs2" class="hover:text-emerald-400 transition">CS2</a>
+        <a href="#fortnite" class="hover:text-emerald-400 transition">Fortnite</a>
+        <a href="#tools" class="hover:text-emerald-400 transition">Tools</a>
+      </div>
+      <button onclick="document.getElementById('cart-area').scrollIntoView({behavior:'smooth'})" 
+              class="bg-emerald-500 hover:bg-emerald-600 px-8 py-4 rounded-2xl font-bold text-black flex items-center gap-3">
+        <i class="fas fa-shopping-cart"></i> Warenkorb
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="min-h-screen flex items-center justify-center bg-gradient-to-br from-black to-zinc-950 relative">
+    <div class="text-center z-10">
+      <h1 class="text-8xl font-black tracking-tighter neon mb-6">UNFAIR ADVANTAGE</h1>
+      <p class="text-3xl text-emerald-300">Premium Cheats • Zero Delay • Sofort Lieferung</p>
+    </div>
+  </section>
+
+  <!-- CS2 -->
+  <section id="cs2" class="py-28 max-w-7xl mx-auto px-8">
+    <h2 class="text-6xl font-black mb-16 neon text-emerald-400">Counter-Strike 2</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <div class="product-card glass rounded-3xl overflow-hidden">
+        <div class="video-container h-80 bg-black">
+          <video autoplay loop muted playsinline>
+            <source src="3864289d0a684d6bb5546c43ed1114c6.mov" type="video/quicktime">
+            <source src="cs2-video.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="p-8">
+          <h3 class="text-2xl font-bold">CS2 Premium Aim + ESP</h3>
+          <p class="text-emerald-400 text-4xl font-bold mt-2">29,99 €</p>
+          
+          <!-- PayPal Add to Cart Button - Ersetze diesen Block durch den echten Code aus deinem PayPal Dashboard für dieses Produkt -->
+          <div class="mt-8">
+            <paypal-cart-button data-id="CS2-AIM-ESP"></paypal-cart-button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FORTNITE -->
+  <section id="fortnite" class="py-28 bg-zinc-950 max-w-7xl mx-auto px-8">
+    <h2 class="text-6xl font-black mb-16 neon text-emerald-400">Fortnite</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <div class="product-card glass rounded-3xl overflow-hidden">
+        <div class="video-container h-80 bg-black">
+          <video autoplay loop muted playsinline>
+            <source src="socialVideoUrl.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="p-8">
+          <h3 class="text-2xl font-bold">Fortnite Zero Delay Aim</h3>
+          <p class="text-emerald-400 text-4xl font-bold mt-2">34,99 €</p>
+          
+          <!-- PayPal Add to Cart Button -->
+          <div class="mt-8">
+            <paypal-cart-button data-id="FORTNITE-ZERO-DELAY"></paypal-cart-button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section id="tools" class="py-28 max-w-7xl mx-auto px-8">
+    <h2 class="text-6xl font-black mb-16 neon text-emerald-400">Performance Tools</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <div class="product-card glass rounded-3xl p-8">
+        <h3 class="text-2xl font-bold">Roblox Premium Cheat</h3>
+        <p class="text-emerald-400 text-4xl font-bold mt-4">24,99 €</p>
+        <div class="mt-8">
+          <paypal-cart-button data-id="ROBLOX-PREMIUM"></paypal-cart-button>
+        </div>
+      </div>
+
+      <div class="product-card glass rounded-3xl p-8">
+        <h3 class="text-2xl font-bold">Aim Tweaks</h3>
+        <p class="text-emerald-400 text-4xl font-bold mt-4">19,99 €</p>
+        <div class="mt-8">
+          <paypal-cart-button data-id="AIM-TWEAKS"></paypal-cart-button>
+        </div>
+      </div>
+
+      <div class="product-card glass rounded-3xl p-8">
+        <h3 class="text-2xl font-bold">Zero Delay Pack</h3>
+        <p class="text-emerald-400 text-4xl font-bold mt-4">39,99 €</p>
+        <div class="mt-8">
+          <paypal-cart-button data-id="ZERO-DELAY-PACK"></paypal-cart-button>
+        </div>
+      </div>
+
+      <div class="product-card glass rounded-3xl p-8">
+        <h3 class="text-2xl font-bold">FPS Boost</h3>
+        <p class="text-emerald-400 text-4xl font-bold mt-4">14,99 €</p>
+        <div class="mt-8">
+          <paypal-cart-button data-id="FPS-BOOST"></paypal-cart-button>
+        </div>
+      </div>
+
+      <div class="product-card glass rounded-3xl p-8">
+        <h3 class="text-2xl font-bold">Ping Reducer</h3>
+        <p class="text-emerald-400 text-4xl font-bold mt-4">17,99 €</p>
+        <div class="mt-8">
+          <paypal-cart-button data-id="PING-REDUCER"></paypal-cart-button>
+        </div>
+      </div>
+
+      <div class="product-card glass rounded-3xl p-8">
+        <h3 class="text-2xl font-bold">Windows Tune</h3>
+        <p class="text-emerald-400 text-4xl font-bold mt-4">12,99 €</p>
+        <div class="mt-8">
+          <paypal-cart-button data-id="WINDOWS-TUNE"></paypal-cart-button>
+        </div>
+      </div>
+
+      <div class="product-card glass rounded-3xl p-8">
+        <h3 class="text-2xl font-bold">Macros</h3>
+        <p class="text-emerald-400 text-4xl font-bold mt-4">15,99 €</p>
+        <div class="mt-8">
+          <paypal-cart-button data-id="MACROS"></paypal-cart-button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAYPAL VIEW CART -->
+  <section id="cart-area" class="py-28 bg-black border-t-2 border-emerald-900">
+    <div class="max-w-5xl mx-auto px-8 text-center">
+      <h2 class="text-6xl font-black neon mb-12">Warenkorb & Bezahlung</h2>
+      <paypal-cart-button data-id="pp-view-cart"></paypal-cart-button>
+      <script>
+        cartPaypal.Cart({ id: "pp-view-cart" });
+      </script>
+    </div>
+  </section>
+
+  <!-- AFTER PURCHASE -->
+  <section class="py-28 bg-zinc-950">
+    <div class="max-w-4xl mx-auto px-8">
+      <h2 class="text-6xl font-black neon text-center mb-16">Nach dem Kauf</h2>
+      <div class="max-w-2xl mx-auto space-y-12">
+        <div class="flex gap-8 items-start">
+          <div class="w-14 h-14 bg-emerald-500 text-black rounded-2xl flex items-center justify-center text-3xl font-bold flex-shrink-0">1</div>
+          <div>
+            <p class="text-2xl font-semibold">Tritt unserem Discord bei</p>
+            <a href="https://discord.gg/4CsEdgzqh" target="_blank" class="text-emerald-400 underline text-xl">https://discord.gg/4CsEdgzqh</a>
+          </div>
+        </div>
+        <div class="flex gap-8 items-start">
+          <div class="w-14 h-14 bg-emerald-500 text-black rounded-2xl flex items-center justify-center text-3xl font-bold flex-shrink-0">2</div>
+          <div>
+            <p class="text-2xl font-semibold">Öffne ein Ticket oder addiere <span class="text-emerald-400 font-bold">bananause23</span></p>
+          </div>
+        </div>
+        <div class="flex gap-8 items-start">
+          <div class="w-14 h-14 bg-emerald-500 text-black rounded-2xl flex items-center justify-center text-3xl font-bold flex-shrink-0">3</div>
+          <div>
+            <p class="text-2xl font-semibold">Sende Screenshot der PayPal Zahlung</p>
+            <p class="text-emerald-400">Du bekommst alle gekauften Produkte sofort im Ticket.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // GSAP Animation
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.from(".product-card", {
+      y: 100,
+      opacity: 0,
+      stagger: 0.12,
+      duration: 1.2,
+      ease: "power3.out",
+      scrollTrigger: "#tools"
+    });
+  </script>
+</body>
+</html>
